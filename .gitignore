@@ -44,3 +44,7 @@ Thumbs.db
 
 # Claude Code (private local settings)
 .claude/settings.local.json
+
+# Private notes
+/CLAUDE.md
+/docs/hero-ideas.md
