@@ -41,3 +41,20 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Claude Code (private local settings)
+.claude/settings.local.json
+
+# Private notes
+/CLAUDE.md
+/AGENTS.md
+/docs/hero-ideas.md
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets
+.env*
