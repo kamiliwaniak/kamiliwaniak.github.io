@@ -48,3 +48,12 @@ Thumbs.db
 # Private notes
 /CLAUDE.md
 /docs/hero-ideas.md
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets
+.env*
