@@ -8,7 +8,7 @@
 
 # Node
 /node_modules
-npm-debug.log
+npm-debug.log*
 yarn-error.log
 
 # IDEs and editors
@@ -42,8 +42,8 @@ __screenshots__/
 .DS_Store
 Thumbs.db
 
-# Claude Code (private local settings)
-.claude/settings.local.json
+# Claude Code (private settings)
+.claude/
 
 # Private notes
 /CLAUDE.md
@@ -58,3 +58,4 @@ next-env.d.ts
 
 # Secrets
 .env*
+*.pem
